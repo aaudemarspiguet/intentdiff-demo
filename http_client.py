@@ -3,7 +3,7 @@
 import requests
 
 BASE_URL = "https://profiles.example.com"
-TIMEOUT_SECONDS = 10
+TIMEOUT_SECONDS = 60
 
 
 def get_json(path: str) -> dict:
